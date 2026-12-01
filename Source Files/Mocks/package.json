@@ -38,7 +38,7 @@
     "eslint": "^10.15.0",
     "eslint-plugin-markdownlint": "^1.0.0",
     "globals": "^17.14.0",
-    "mime-types": "3.0.2",
+    "mime-types": "2.1.35",
     "postcss-cli": "^12.0.0",
     "postcss-discard-duplicates": "^9.0.7",
     "postcss-inline-svg": "^6.0.0",

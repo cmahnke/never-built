@@ -40,3 +40,6 @@ updates:
     ignore:
       - dependency-name: "typescript"
         versions: ">=7"
+      # vite-multiple-assets@2.2.6 peers ^2.1.35, v3 not supported upstream yet
+      - dependency-name: "mime-types"
+        versions: ">=3"
