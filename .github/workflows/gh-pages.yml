@@ -139,7 +139,7 @@ jobs:
       - name: Setup Mock
         run: |
           cd Source\ Files/Mocks/
-          npm i
+          npm ci
           npm run build
           mv ./dist/assets ../../docs/
           mkdir -p ../../docs/future

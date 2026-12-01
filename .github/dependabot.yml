@@ -18,6 +18,9 @@ updates:
       npm:
         patterns:
         - '*'
+    ignore:
+      - dependency-name: "typescript"
+        versions: ">=7"
   - package-ecosystem: "gitsubmodule"
     directory: "/"
     schedule:
@@ -34,3 +37,6 @@ updates:
       npm-mocks:
         patterns:
         - '*'
+    ignore:
+      - dependency-name: "typescript"
+        versions: ">=7"
