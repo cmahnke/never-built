@@ -1,11 +1,11 @@
 {
   "dependencies": {
     "@glidejs/glide": "^3.7.1",
-    "motion": "^15.0.1",
+    "motion": "^15.0.2",
     "terminal.css": "^0.7.5",
     "chroma-js": "^3.3.0",
-    "maplibre-gl": "^6.21.0",
-    "ua-parser-js": "^2.0.10"
+    "maplibre-gl": "^6.22.0",
+    "ua-parser-js": "^2.0.11"
   },
   "devDependencies": {
     "@types/chroma-js": "^3.1.3",
