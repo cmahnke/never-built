@@ -1,0 +1,52 @@
+/* agave-latin-400-normal */
+@font-face {
+  font-family: 'Agave';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(/fonts/agave-latin-400-normal.woff2) format('woff2'), url(/fonts/agave-latin-400-normal.woff) format('woff');
+}/* agave-latin-700-normal */
+@font-face {
+  font-family: 'Agave';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url(/fonts/agave-latin-700-normal.woff2) format('woff2'), url(/fonts/agave-latin-700-normal.woff) format('woff');
+}/* agave-latin-400-normal */
+@font-face {
+  font-family: 'Agave';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(/fonts/agave-latin-400-normal.woff2) format('woff2'), url(/fonts/agave-latin-400-normal.woff) format('woff');
+}/* agave-latin-400-normal */
+@font-face {
+  font-family: 'Agave';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(/fonts/agave-latin-400-normal.woff2) format('woff2'), url(/fonts/agave-latin-400-normal.woff) format('woff');
+}/* agave-latin-700-normal */
+@font-face {
+  font-family: 'Agave';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url(/fonts/agave-latin-700-normal.woff2) format('woff2'), url(/fonts/agave-latin-700-normal.woff) format('woff');
+}/* agave-latin-400-normal */
+@font-face {
+  font-family: 'Agave';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(/fonts/agave-latin-400-normal.woff2) format('woff2'), url(/fonts/agave-latin-400-normal.woff) format('woff');
+}
+
+/* agave-latin-700-normal */
+@font-face {
+  font-family: 'Agave';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url(/fonts/agave-latin-700-normal.woff2) format('woff2'), url(/fonts/agave-latin-700-normal.woff) format('woff');
+}
