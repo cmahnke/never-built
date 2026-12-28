@@ -4,7 +4,7 @@
     "motion": "^15.0.3",
     "terminal.css": "^0.7.5",
     "chroma-js": "^3.3.0",
-    "maplibre-gl": "^6.23.0",
+    "maplibre-gl": "^6.23.1",
     "ua-parser-js": "^2.0.11"
   },
   "devDependencies": {
